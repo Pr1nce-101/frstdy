@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+a:link {
+  color: rgb(107, 235, 107);
+  background-color: blue;
+  text-decoration: rgb(80, 7, 43);
+}
+a:visited {
+  color: rgb(179, 83, 99);
+  background-color: gray;
+  text-decoration: blueviolet;
+}
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline dotted;
+}
+a:active {
+  color: rgb(214, 214, 63);
+  background-color: transparent;
+  text-decoration: underline;
+}
+h1{
+    background-image: url(Spiderman.jpeg);
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size:auto;
+}
+table,th,td {
+border: 3px solid black;
+border-collapse: collapse;
+
+border-radius: 30px;
+border-style: dotted;
+
+}
+th{
+  text-align: left;
+}
+td{
+  text-align: center
+}
+th, td{
+  padding: 5px;
+}
+th:nth-child(even), td:nth-child(odd) {
+  background-color: #17a8a8;
+}
+th:nth-child(odd), td:nth-child(even) {
+  background-color: rgb(7, 36, 73);
+}
+tr:hover td,
+tr:hover th{
+  background-color: rgb(99, 76, 122);
+}
+button {
+  padding: 6px;
+  font-style: italic;
+  background-color: black;
+  color: azure;
+  cursor: pointer;
+}
+;
+
+</style>
+    <title>NOT JUST A RANDOM DOCUMENT</title>
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+</head>
+<body style="background-color: rgb(191, 191, 204);">
+    <h2 style="font-family: Arial, Helvetica, sans-serif; font-size: 30px; font-weight: bold; color: brown;"><ins>Welcome To This Website</ins></insThis></h2>
+  
+    <b> This is a<del>n old </del> <mark> <em> new</em> </mark> Website, so, permit the chaos.</b><br>
+   <div> <button id="colorbtn" onclick="changeColor()"> Click 4 Fun</button></div>
+    <hr>
+    <pre style="background-color: black; color: blueviolet; text-align: center;"> 
+        <ins> This is a made up poem: </ins>
+        
+        I dont know how to write a poem,
+        
+        So I'm just writing jibberish,
+        
+        Until I have reached four lines,
+        
+        This is the fourth line, so, I'm stopping here.
+    </pre>
+    <hr>
+    <h2 style="color: beige; font-size: 450%;"> THIS IS A MEANINGLESS HEADING</h1>
+    <p1 style="background-color: aqua;"> This is a meaningless paragraph that is broken, though it isnt broken right now, it will be in a sec... <br>
+    You see, its broken now.</p1>
+<br>
+<a href="https://www.jw.org/en/" target= "_blank" title=" This Takes You to The Jehovah's Witnesses Official Website"> This a link for answers to <strong style="font-size: 110%;"> lifes </strong> big questions.</a><p> I just wanted to get serious for a moment, therefore enjoy that link and here's little info about the owners of that link.</p>
+<p><abbr title= "Jehovah's Witness Organization">JW.Org</abbr> is a non profit, non governmental, christian organization. </p>
+<a href="mailto:jahdielnoboh1@gmail.com" target="_blank">This is an email to reach out to me, to get more info</a>
+<hr>
+<em><h2> To digress this is Dj Khalid and he is suffering from...</em><strong>Success</strong></h1>
+<img src="myphoto.png" alt="Me Fr" style="width: 300px; height: 250px;">
+<br> <img src="why-animated-gif.gif" style="width: 100px; height: 100px;">
+<p1 style="font-size: 40px;"> Glad you asked. DJ Khaled is “suffering from success” because the pressure, stress, envy, and loss of peace that come with fame and achievement create struggles as heavy as the rewards of success.</p1>
+<h1 style="color: white;"><ins>
+    <pre> A 
+   totally
+       normal 
+             image is
+         coming up
+     next</pre>
+</ins><small style="color: rgb(72, 52, 126);">*wink*</small></h3>
+<img src="asetup.png" alt="A Set UP" usemap="#Asetup">
+<map name="Asetup">
+    <area shape="rect" coords="272,347,32,41" alt="computer" href="https://en.wikipedia.org/wiki/Computer" target="_blank">
+    <area shape="rect" coords="333,247,287,173" alt="phone" href="https://en.wikipedia.org/wiki/Mobile_phone" target="_blank">
+    <area shape="circle" coords="336,300,46" alt="tea" href="https://en.wikipedia.org/wiki/English_breakfast_tea" target="_blank">
+</map>
+<hr>
+<table style="width: 100%; border: 100px; background: rgb(253, 252, 252); border: black;">
+  <tr style="height: 50px;">
+    <th style="width:20% ;">Items</th>
+    <th style="width:20% ;">Laptop</th>
+    <th style="width:20% ;">Phone</th>
+    <th style="width:20% ;">Tea</th>
+  </tr>
+  <tr>
+    <th rowspan="2">Type and Colour</th>
+    <td >Macbook</td>
+    <td>iPhone</td>
+    <td>Houjicha</td>
+  </tr>
+  <tr>
+
+    <td>Silver</td>
+    <td>Black</td>
+    <td>Dark Brown</td>
+  </tr>
+  <script>
+        let btn = document.querySelector("#colorbtn")
+        btn.addEventListener("click", function changeColor(){
+      document.body.style.color = "rgb(191, 191, 204)";
+    });
+  </script>
+</table>
+</body>
+</html>
